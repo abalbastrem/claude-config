@@ -62,8 +62,8 @@ if [ -f "$transcript" ]; then
 fi
 
 # Name of the GitHub repo this branch pushes to (where a PR from here goes), read
-# from local git config on every render (no network). The folder is shown only
-# when its name differs from the repo's, so the line never repeats it. Falls
+# from local git config on every render (no network). The folder is always
+# shown, even when it has the same name as the repo. Falls
 # back to origin on a detached HEAD or a branch with no remote; omitted outside
 # a repo or if there's no such remote.
 repo=""
@@ -73,7 +73,6 @@ url=$(git --no-optional-locks -C "$cwd" remote get-url --push "${remote:-origin}
 if [ -n "$url" ]; then
   slug=$(printf '%s' "$url" | sed -E 's#/+$##; s#\.git$##; s#^.*[:/]([^/:]+/[^/:]+)$#\1#')
   repo=${slug##*/}
-  [ "$repo" = "$dir" ] && dir=""
 fi
 
 # Each repo gets its own background colour, derived from its owner/name, so a
