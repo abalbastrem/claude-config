@@ -128,9 +128,9 @@ Quan la feina passa per OpenSpec, valen totes les regles d'abans, i aquestes con
 - En TDD, fes primer el commit `test:` i després el `feat:`, perquè es vegi que el test fallava.
 - El merge dels PR es fa amb squash: els commits separats serveixen mentre es programa, no a l'historial final.
 - Als forks, els PR i el seguiment de les branques apunten al meu fork, mai al repo original. Passa sempre `--repo` i `--base` a `gh pr create`.
-- Quan em demanis fer el merge d'un PR, inclou-hi sempre l'enllaç sencer.
 - Obre cada PR com a esborrany (`gh pr create --draft`): GitHub no deixa fer el merge d'un esborrany. Per ordre: passa-hi l'agent `adversarial-reviewer`, publica'n la revisió al PR, aplica les correccions que acordem, publica l'`Aprobado:` si en queden de pendents i, només aleshores, marca'l com a llest (`gh pr ready`). Si després hi has de fer més commits, torna'l a esborrany (`gh pr ready --undo`) i repeteix-ho.
-- Quan un revisor comenti un PR, resumeix-me el comentari i dona'm l'enllaç. Si la revisió es fa en local, publica-la al PR perquè en quedi constància.
+- Quan un revisor comenti un PR, resumeix-me el comentari i dona'm l'enllaç del comentari. Si la revisió es fa en local, publica-la al PR perquè en quedi constància.
+- Cada vegada que parlis amb mi d'un PR, ni que sigui per esmentar-lo, inclou-hi l'URL sencer (`https://github.com/<propietari>/<repo>/pull/N`), no només `#N`. Si n'hi ha diversos, un URL per PR. No cal dins del mateix PR.
 
 ## Jira
 
